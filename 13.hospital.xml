@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!--Sanjita-->
+<hospital xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="13.hospital.xsd">
+    <patient>
+        <name>
+            <first>Sita</first>
+            <middle>Kumari</middle>
+            <last>Shrestha</last>
+        </name>
+
+        <patientNumber>12345</patientNumber>
+        <doctorName>Dr. Ram Sharma</doctorName>
+
+        <disease>Fever</disease>
+        <disease>Diabetes</disease>
+
+        <consultationCharge>1500</consultationCharge>
+
+        <labTests>
+            <test>Blood Test</test>
+            <test>X-Ray</test>
+            <test>Urine Test</test>
+        </labTests>
+
+    </patient>
+</hospital>

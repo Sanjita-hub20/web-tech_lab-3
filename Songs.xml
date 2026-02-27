@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!--Sanjita-->
+<songs>
+    <song>
+        <name>Shape of You</name>
+        <singer>Ed Sheeran</singer>
+        <composedBy>Ed Sheeran</composedBy>
+        <length>3:53</length>
+    </song>
+    <song>
+        <name>Blinding Lights</name>
+        <singer>The Weeknd</singer>
+        <composedBy>The Weeknd</composedBy>
+        <length>3:20</length>
+    </song>
+    <song>
+        <name>Faded</name>
+        <singer>Alan Walker</singer>
+        <composedBy>Alan Walker</composedBy>
+        <length>3:32</length>
+    </song>
+    <song>
+        <name>Believer</name>
+        <singer>Imagine Dragons</singer>
+        <composedBy>Dan Reynolds</composedBy>
+        <length>3:24</length>
+    </song>
+</songs>

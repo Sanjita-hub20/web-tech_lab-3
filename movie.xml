@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!--Sanjita-->
+<movies xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="movie.xsd">
+    <Movie id="M1">
+        <title>3 Idiots</title>
+        <year>2009</year>
+        <_director name="Rajkumar Hirani">Rajkumar Hirani</_director>
+        <comment lang="en">Very inspiring movie.</comment>
+        <newcomment>Must watch for students.</newcomment>
+    </Movie>
+
+    <Movie id="M2">
+        <title>Bahubali</title>
+        <year>2015</year>
+        <_director>S. S. Rajamouli</_director>
+        <comment>Epic historical drama.</comment>
+    </Movie>
+</movies>

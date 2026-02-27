@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!--Sanjita-->
+<?xml-stylesheet type="text/xsl" href="9.data.xsl"?>
+<course_data>
+
+    <main_title>Hello Everyone! Welcome to XML to CSS</main_title>
+
+    <category name="Algo">
+        <item color="green">Greedy Algo</item>
+        <item color="red">Randomised Algo</item>
+        <item color="blue">Searching Algo</item>
+        <item color="orange">Sorting Algo</item>
+    </category>
+
+    <category name="Data Structures">
+        <item color="green">Array</item>
+        <item color="black">Stack</item>
+        <item color="blue">Queue</item>
+        <item color="pink">Linked List</item>
+    </category>
+
+    <category name="Web Technology">
+        <item color="orange">HTML</item>
+        <item color="red">CSS</item>
+        <item color="blue">Java Script</item>
+        <item color="cyan">Php</item>
+    </category>
+
+    <category name="Languages">
+        <item color="brown">C/C++</item>
+        <item color="grey">Java</item>
+        <item color="green">Python</item>
+        <item color="magenta">Ruby</item>
+    </category>
+
+    <category name="DBMS">
+        <item color="blue">Basics</item>
+        <item color="red">ER Diagram</item>
+        <item color="orange">Normalization</item>
+        <item color="gold">Transaction Concepts</item>
+    </category>
+
+</course_data>

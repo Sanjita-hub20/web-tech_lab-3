@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!--Sanjita-->
+<book  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+  xsi:noNamespaceSchemaLocation="C:/Users/Sanjita/Documents/web%20xml/book.xsd">
+  <title>Java Programming</title>
+  <author>James Gosling</author>
+  <isbn>978-93-12345-67-8</isbn>
+  <publisher>Oracle Press</publisher>
+  <edition>5</edition>
+  <price>650</price>
+</book>

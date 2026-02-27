@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <!-- Root Element -->
+    <xs:element name="school">
+
+        <xs:complexType>
+            <xs:sequence>
+
+                <xs:element name="name" type="xs:string"/>
+                <xs:element name="location" type="xs:string"/>
+
+                <!-- Staff Collection -->
+                <xs:element name="staffCollection">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="staff" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="name" type="xs:string"/>
+                                        <xs:element name="title" type="xs:string" minOccurs="0"/>
+
+                                        <xs:element name="category">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:string">
+                                                    <xs:enumeration value="academic"/>
+                                                    <xs:enumeration value="general"/>
+                                                    <xs:enumeration value="technical"/>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+
+                                        <!-- Address Complex Type -->
+                                        <xs:element name="address" minOccurs="1" maxOccurs="unbounded">
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <xs:element name="street" type="xs:string"/>
+                                                    <xs:element name="suburb" type="xs:string"/>
+                                                    <xs:element name="postcode" type="xs:string"/>
+                                                </xs:sequence>
+                                            </xs:complexType>
+                                        </xs:element>
+
+                                    </xs:sequence>
+
+                                    <xs:attribute name="staffId" type="xs:string" use="required"/>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+                <!-- Subjects -->
+                <xs:element name="subjects">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="subject" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="name" type="xs:string"/>
+                                        <xs:element name="description" type="xs:string"/>
+
+                                        <xs:element name="capacity">
+                                            <xs:simpleType>
+                                                <xs:restriction base="xs:integer">
+                                                    <xs:minInclusive value="6"/>
+                                                    <xs:maxInclusive value="400"/>
+                                                </xs:restriction>
+                                            </xs:simpleType>
+                                        </xs:element>
+
+                                        <xs:element name="taughtBy" type="xs:string" minOccurs="1" maxOccurs="unbounded"/>
+
+                                    </xs:sequence>
+
+                                    <xs:attribute name="subjectCode" type="xs:string" use="required"/>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+            </xs:sequence>
+
+            <xs:attribute name="schoolId" type="xs:string" use="required"/>
+
+        </xs:complexType>
+
+        <!-- Unique Staff ID -->
+        <xs:key name="staffKey">
+            <xs:selector xpath="staffCollection/staff"/>
+            <xs:field xpath="@staffId"/>
+        </xs:key>
+
+        <!-- Unique Subject Code -->
+        <xs:key name="subjectKey">
+            <xs:selector xpath="subjects/subject"/>
+            <xs:field xpath="@subjectCode"/>
+        </xs:key>
+
+        <!-- Subject must refer to valid staff -->
+        <xs:keyref name="staffReference" refer="staffKey">
+            <xs:selector xpath="subjects/subject/taughtBy"/>
+            <xs:field xpath="."/>
+        </xs:keyref>
+
+    </xs:element>
+
+</xs:schema>

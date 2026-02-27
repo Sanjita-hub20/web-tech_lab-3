@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!--Sanjita-->
+<TU xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="15.employee.xsd">
+    <Employee>
+        <Post>Manager</Post>
+        <Salary>30000</Salary>
+        <Gender>female</Gender>
+        <UserName>samita123</UserName>
+        <Password>Aabc1234</Password>
+    </Employee>
+</TU>

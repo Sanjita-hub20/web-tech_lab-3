@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!--Sanjita-->
+<books xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="books.xsd">
+    <book ISBN="978-1234567890">
+        <title>Programming Basics</title>
+        <author title="mr">
+            <firstname>John</firstname>
+            <middlename>A.</middlename>
+            <lastname>Doe</lastname>
+            <phone>9801234567</phone>
+            <email>john.doe@gmail.com</email>
+        </author>
+        <author>
+            <firstname>Jane</firstname>
+            <middlename>B.</middlename>
+            <lastname>Smith</lastname>
+            <phone>9812345678</phone>
+            <email>jane.smith@gmail.com</email>
+        </author>
+        <pageno>250</pageno>
+        <price currency="NPR">550</price>
+    </book>
+
+    <book ISBN="978-0987654321">
+        <title>Advanced Math</title>
+        <author>
+            <firstname>Emily</firstname>
+            <middlename>C.</middlename>
+            <lastname>Brown</lastname>
+            <phone>9823456789</phone>
+            <email>emily.brown@gmail.com</email>
+        </author>
+        <pageno>300</pageno>
+        <price currency="USD">500</price>
+    </book>
+</books>

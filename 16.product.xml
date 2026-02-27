@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!--Sanjita-->
+<?xml-stylesheet type="text/xsl" href="16.product.xsl"?>
+<products>
+    <product>
+        <productname>Laptop</productname>
+        <category>Electronics</category>
+        <price>800</price>
+        <quantity>15</quantity>
+    </product>
+
+    <product>
+        <productname>Mouse</productname>
+        <category>Electronics</category>
+        <price>20</price>
+        <quantity>5</quantity>
+    </product>
+
+    <product>
+        <productname>Chair</productname>
+        <category>Furniture</category>
+        <price>100</price>
+        <quantity>20</quantity>
+    </product>
+</products>

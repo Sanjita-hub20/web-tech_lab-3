@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!--Sanjita-->
+<school xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="school.xsd" schoolId="S101">
+    <name>School of Computing</name>
+    <location>Kathmandu</location>
+    <staffCollection>
+
+        <staff staffId="ST01">
+            <name>Ram Sharma</name>
+            <title>Professor</title>
+            <category>academic</category>
+
+            <address>
+                <street>Putalisadak</street>
+                <suburb>Kathmandu</suburb>
+                <postcode>44600</postcode>
+            </address>
+        </staff>
+
+        <staff staffId="ST02">
+            <name>Sita Rai</name>
+            <category>technical</category>
+
+            <address>
+                <street>Baneshwor</street>
+                <suburb>Kathmandu</suburb>
+                <postcode>44600</postcode>
+            </address>
+
+            <address>
+                <street>Lalitpur</street>
+                <suburb>Patan</suburb>
+                <postcode>44700</postcode>
+            </address>
+        </staff>
+
+    </staffCollection>
+    <subjects>
+
+        <subject subjectCode="CS101">
+            <name>XML Programming</name>
+            <description>Introduction to XML and Schema</description>
+            <capacity>60</capacity>
+            <taughtBy>ST01</taughtBy>
+        </subject>
+
+    </subjects>
+
+</school>
